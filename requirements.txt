@@ -1,0 +1,22 @@
+
+# Data analysis
+pandas
+numpy
+openpyxl
+xlrd
+
+# Machine Learning
+scikit-learn
+xgboost
+joblib
+
+# AI and Multi-Agent System
+langgraph
+langchain-google-genai
+
+# Dashboard and Visualization
+streamlit
+plotly
+
+# Environment variables
+python-dotenv
